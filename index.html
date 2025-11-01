@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gestor de Tareas</title>
+  <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Gestor de Tareas 📝</h1>
+    </header>
+
+    <main>
+      <section id="task-form-section">
+        <h2>Agregar nueva tarea</h2>
+        <form id="task-form">
+          <input
+            type="text"
+            id="task-input"
+            placeholder="Escribe una tarea..."
+            required
+          />
+          <button type="submit">Agregar</button>
+        </form>
+      </section>
+
+      <section id="task-list-section">
+        <h2>Mis tareas</h2>
+        <ul id="task-list"></ul>
+      </section>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>
